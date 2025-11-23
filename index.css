@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: aliceblue;
+}
+
+div{
+    margin-top: 200px;
+    margin-left: 200px;
+    align-items: center;
+    display: block;
+}
+
+button{
+    margin-top: 70px;
+    margin-left: 100px;
+    padding: 10px;
+    background-color: cyan;
+    color: black;
+    cursor: pointer;
+    border-radius: 60px;
+    
+}
